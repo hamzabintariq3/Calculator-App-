@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline-variant": "#d2c5ab", "primary-container": "#feca13", "surface-container": "#ebeef5", "surface-container-high": "#e5e8ef", "on-tertiary-fixed": "#001f24", "surface-variant": "#dfe2e9", "tertiary-fixed-dim": "#00daf2", "tertiary-fixed": "#9af0ff", "primary-fixed": "#ffe08f", "on-surface-variant": "#4e4632", "background": "#f7f9ff", "on-secondary-fixed": "#231b00", "on-secondary-container": "#755f00", "on-error-container": "#93000a", "on-background": "#181c21", "inverted": "#2D3136", "primary-fixed-dim": "#f3c000", "on-tertiary": "#ffffff", "on-error": "#ffffff", "on-tertiary-fixed-variant": "#004f58", "secondary-fixed": "#ffe07f", "text-secondary": "#4D4631", "secondary-fixed-dim": "#e7c348", "secondary-container": "#ffda5c", "on-secondary-fixed-variant": "#564500", "tertiary": "#006875", "on-primary": "#ffffff", "primary": "#755b00", "text-primary": "#000000", "secondary": "#725c00", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-secondary": "#ffffff", "primary-dark": "#725B00", "on-tertiary-container": "#00626e", "surface-grey": "#E5E8EF", "outline": "#807660", "inverse-on-surface": "#eef1f8", "error": "#ba1a1a", "on-primary-fixed-variant": "#584400", "surface-tint": "#755b00", "surface-container-low": "#f1f4fb", "surface-container-highest": "#dfe2e9", "on-surface": "#181c21", "surface-bright": "#f7f9ff", "on-primary-container": "#6e5600", "error-red": "#B21612", "tag-blue-grey": "#CCD6E5", "inverse-surface": "#2d3136", "surface": "#FBFCFC", "inverse-primary": "#f3c000", "surface-dim": "#d7dae1", "tertiary-container": "#00e5fe", "tertiary-dark": "#1F6876", "on-primary-fixed": "#241a00" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "8px", "gutter": "12px", "space-xs": "4px", "margin": "20px", "space-xl": "32px", "space-lg": "24px", "space-md": "16px" }, "fontFamily": { "button-label": ["Inter"], "badge": ["Inter"], "nav-label": ["Inter"], "caption": ["Inter"], "section-heading": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "nav-label-active": ["Inter"], "body": ["Inter"], "screen-title": ["Inter"] }, "fontSize": { "button-label": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "badge": ["13px", { "lineHeight": "16px", "fontWeight": "500" }], "nav-label": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "caption": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "section-heading": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "26px", "fontWeight": "700" }], "nav-label-active": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "screen-title": ["34px", { "lineHeight": "40px", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Go back" class="w-11 h-11 flex items-center justify-center -ml-space-xs text-on-surface hover:text-primary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-md text-headline-md text-on-surface truncate">In Store Collection Checklist</h1></div><button aria-label="User Profile" class="w-11 h-11 flex items-center justify-center" type="button"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></button></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-32">
+<!-- Status Sync Bar Sub-header -->
+<div class="flex items-center justify-between py-space-sm mb-space-sm">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-badge text-badge text-tertiary-dark font-medium">Synced with Cart</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant font-caption text-caption">
+<span class="material-symbols-outlined text-[16px] text-tertiary">wifi</span>
+<span>Live Route Active</span>
+</div>
+</div>
+<!-- Store Hero Card -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md shadow-sm mb-space-lg overflow-hidden">
+<div class="flex items-start justify-between gap-space-sm mb-space-sm">
+<div class="flex flex-col min-w-0">
+<div class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-[11px] font-semibold tracking-wide uppercase w-fit mb-1">
+<span class="material-symbols-outlined text-[13px]">storefront</span>
+          In-Store Mode · Stop 1 of 2
+        </div>
+<h2 class="font-headline-md text-headline-md text-on-surface truncate">Al-Madina General Store</h2>
+<p class="font-caption text-caption text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[15px] text-primary">pin_drop</span>
+          Aisle 3 · Dhanmondi Road 27
+        </p>
+</div>
+<button aria-label="Store QR" class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shrink-0 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">qr_code_scanner</span>
+</button>
+</div>
+<!-- Active Assistant Badge -->
+<div class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-surface mb-space-md">
+<div class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center text-primary-dark">
+<span class="material-symbols-outlined text-[15px]">support_agent</span>
+</div>
+<span class="font-caption text-caption text-on-surface flex-1">Shopkeeper Kabir is ready at Counter #2</span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between font-caption text-caption">
+<span class="text-on-surface font-medium">Progress: 2 of 4 gathered</span>
+<span class="font-semibold text-primary">50%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-grey rounded-full overflow-hidden">
+<div class="h-full bg-primary-dark rounded-full w-1/2 transition-all duration-300"></div>
+</div>
+</div>
+</div>
+<!-- Checklist Section -->
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Picks in this Store</h3>
+<span class="font-caption text-caption text-on-surface-variant">4 items listed</span>
+</div>
+<div class="flex flex-col gap-space-sm mb-space-lg">
+<!-- Item 1: Miniket Rice (Checked) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-start gap-space-sm transition-opacity">
+<button aria-label="Uncheck Miniket Rice" class="w-6 h-6 rounded-full bg-tertiary-dark text-on-tertiary flex items-center justify-center shrink-0 mt-0.5" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<p class="font-button-label text-button-label text-on-surface-variant line-through truncate">Miniket Rice (Polished) 5kg</p>
+<span class="font-button-label text-button-label text-on-surface-variant shrink-0">৳405</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-grey font-badge text-badge text-tertiary-dark font-medium">
+            Collected
+          </span>
+<span class="font-caption text-caption text-on-surface-variant">Rice Bin · Floor sack</span>
+</div>
+</div>
+</div>
+<!-- Item 2: Teer Soybean Oil (Checked) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-start gap-space-sm transition-opacity">
+<button aria-label="Uncheck Teer Soybean Oil" class="w-6 h-6 rounded-full bg-tertiary-dark text-on-tertiary flex items-center justify-center shrink-0 mt-0.5" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+</button>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<p class="font-button-label text-button-label text-on-surface-variant line-through truncate">Teer Fortified Soybean Oil 2L</p>
+<span class="font-button-label text-button-label text-on-surface-variant shrink-0">৳370</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-grey font-badge text-badge text-tertiary-dark font-medium">
+            Collected
+          </span>
+<span class="font-caption text-caption text-on-surface-variant">Aisle 1 · Cooking Oils</span>
+</div>
+</div>
+</div>
+<!-- Item 3: Farm Fresh Brown Eggs (Active Pick) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md ring-2 ring-primary-container relative">
+<div class="flex items-start gap-space-sm">
+<button aria-label="Mark Farm Fresh Eggs done" class="w-6 h-6 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 mt-0.5 active:bg-primary" type="button">
+<span class="w-3 h-3 rounded-full bg-primary-container"></span>
+</button>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h4 class="font-button-label text-button-label text-on-surface font-semibold truncate">Farm Fresh Brown Eggs 12pcs</h4>
+<span class="font-button-label text-button-label text-on-surface font-bold shrink-0">৳170</span>
+</div>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">
+            Brand: Kazi Farms / Paragon · <span class="font-medium text-on-surface">Dairy &amp; Poultry Rack C</span>
+</p>
+<!-- Action buttons for active pick -->
+<div class="flex items-center gap-2 mt-space-sm">
+<button class="flex-1 h-9 rounded-full bg-primary-container text-on-primary-container font-badge text-badge font-semibold flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">done</span>
+              Mark Done
+            </button>
+<button class="px-3 h-9 rounded-full bg-surface-grey text-on-surface font-badge text-badge font-medium flex items-center justify-center gap-1 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+              Need Alternate?
+            </button>
+</div>
+</div>
+</div>
+<!-- Missing alert banner embedded inside/beneath the active item -->
+<div class="mt-space-sm rounded-lg bg-surface-container-low p-2.5 flex items-start gap-2">
+<span class="material-symbols-outlined text-error-red text-[18px] shrink-0 mt-0.5">info</span>
+<div class="flex-1 min-w-0">
+<p class="font-caption text-caption text-on-surface">
+<span class="font-medium text-error-red">Missing Farm Fresh Eggs?</span> Ask shopkeeper for Aarong Dairy Brown (12 pcs) or tap to substitute.
+          </p>
+<button class="mt-1 font-caption text-caption font-semibold text-primary-dark flex items-center gap-0.5 hover:underline" type="button">
+            Apply Aarong 12 pcs (৳175)
+            <span class="material-symbols-outlined text-[14px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4: Salt ACI (Unchecked) -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-start gap-space-sm">
+<button aria-label="Mark Salt done" class="w-6 h-6 rounded-full bg-surface-container flex items-center justify-center shrink-0 mt-0.5" type="button">
+<span class="w-2.5 h-2.5 rounded-full bg-transparent"></span>
+</button>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<p class="font-button-label text-button-label text-on-surface truncate">Salt (ACI) 1kg</p>
+<span class="font-button-label text-button-label text-on-surface shrink-0">৳42</span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="font-caption text-caption text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">navigation</span>
+            Aisle 2 · Spices &amp; Condiments
+          </span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Counter / Impulse Picks Section -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Spontaneous Quick-Add</h3>
+<span class="font-caption text-caption text-primary-dark font-medium">Near Counter</span>
+</div>
+<div class="flex gap-space-sm overflow-x-auto pb-1 -mx-margin px-margin">
+<!-- Impulse 1 -->
+<div class="min-w-[210px] bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex items-center justify-between shrink-0">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-dark shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_drink</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-button-label text-[14px] text-on-surface font-medium truncate">Aarong Milk 1L</span>
+<span class="font-caption text-caption text-on-surface-variant">৳90</span>
+</div>
+</div>
+<button aria-label="Add Aarong Milk" class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Impulse 2 -->
+<div class="min-w-[210px] bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex items-center justify-between shrink-0">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary-dark shrink-0">
+<span class="material-symbols-outlined text-[20px]">bakery_dining</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-button-label text-[14px] text-on-surface font-medium truncate">Pran Toast 300g</span>
+<span class="font-caption text-caption text-on-surface-variant">৳55</span>
+</div>
+</div>
+<button aria-label="Add Pran Toast" class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Next Destination Teaser -->
+<div class="bg-surface-container-high rounded-xl p-space-md shadow-sm mb-space-lg">
+<div class="flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-lowest flex items-center justify-center text-tertiary-dark shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">directions_walk</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="font-caption text-[11px] font-bold text-on-surface-variant uppercase tracking-wider">Next Stop Preview</span>
+<span class="font-caption text-caption text-on-surface-variant">3 min walk</span>
+</div>
+<p class="font-button-label text-button-label text-on-surface font-semibold truncate mt-0.5">
+          Lazz Pharma (Stop 2) · 470m
+        </p>
+<p class="font-caption text-caption text-on-surface-variant mt-0.5">
+          1 item remaining: <span class="text-on-surface font-medium">Dettol Antiseptic Liquid 100ml</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Summary & Actions -->
+<div class="fixed bottom-0 left-0 right-0 z-40 bg-surface/95 backdrop-blur-md px-margin py-space-sm shadow-[0_-4px_16px_rgba(0,0,0,0.06)] pb-safe">
+<div class="max-w-[420px] mx-auto flex flex-col gap-2">
+<!-- Subtotal row -->
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-on-surface-variant">Stop 1 Subtotal (2 items collected):</span>
+<span class="font-button-label text-button-label font-bold text-on-surface">৳775</span>
+</div>
+<!-- Action CTAs -->
+<div class="flex items-center gap-space-sm">
+<button aria-label="Scan Shelf Barcode" class="h-12 px-4 rounded-full bg-surface-grey text-on-surface font-button-label text-button-label flex items-center justify-center gap-1.5 shrink-0 active:scale-95 transition-transform" type="button">
+<span class="material-symbols-outlined text-[20px]">barcode_scanner</span>
+<span>Scan</span>
+</button>
+<button class="flex-1 h-12 px-space-md rounded-full bg-primary-container text-text-primary font-button-label text-button-label font-bold flex items-center justify-center gap-1.5 shadow-sm active:scale-98 transition-transform" type="button">
+<span>Complete Stop 1 &amp; Go to Stop 2</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div></main></body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "outline-variant": "#d2c5ab", "primary-container": "#feca13", "surface-container": "#ebeef5", "surface-container-high": "#e5e8ef", "on-tertiary-fixed": "#001f24", "surface-variant": "#dfe2e9", "tertiary-fixed-dim": "#00daf2", "tertiary-fixed": "#9af0ff", "primary-fixed": "#ffe08f", "on-surface-variant": "#4e4632", "background": "#f7f9ff", "on-secondary-fixed": "#231b00", "on-secondary-container": "#755f00", "on-error-container": "#93000a", "on-background": "#181c21", "inverted": "#2D3136", "primary-fixed-dim": "#f3c000", "on-tertiary": "#ffffff", "on-error": "#ffffff", "on-tertiary-fixed-variant": "#004f58", "secondary-fixed": "#ffe07f", "text-secondary": "#4D4631", "secondary-fixed-dim": "#e7c348", "secondary-container": "#ffda5c", "on-secondary-fixed-variant": "#564500", "tertiary": "#006875", "on-primary": "#ffffff", "primary": "#755b00", "text-primary": "#000000", "secondary": "#725c00", "surface-container-lowest": "#ffffff", "error-container": "#ffdad6", "on-secondary": "#ffffff", "primary-dark": "#725B00", "on-tertiary-container": "#00626e", "surface-grey": "#E5E8EF", "outline": "#807660", "inverse-on-surface": "#eef1f8", "error": "#ba1a1a", "on-primary-fixed-variant": "#584400", "surface-tint": "#755b00", "surface-container-low": "#f1f4fb", "surface-container-highest": "#dfe2e9", "on-surface": "#181c21", "surface-bright": "#f7f9ff", "on-primary-container": "#6e5600", "error-red": "#B21612", "tag-blue-grey": "#CCD6E5", "inverse-surface": "#2d3136", "surface": "#FBFCFC", "inverse-primary": "#f3c000", "surface-dim": "#d7dae1", "tertiary-container": "#00e5fe", "tertiary-dark": "#1F6876", "on-primary-fixed": "#241a00" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "8px", "gutter": "12px", "space-xs": "4px", "margin": "20px", "space-xl": "32px", "space-lg": "24px", "space-md": "16px" }, "fontFamily": { "button-label": ["Inter"], "badge": ["Inter"], "nav-label": ["Inter"], "caption": ["Inter"], "section-heading": ["Inter"], "headline-lg": ["Inter"], "headline-md": ["Inter"], "nav-label-active": ["Inter"], "body": ["Inter"], "screen-title": ["Inter"] }, "fontSize": { "button-label": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "badge": ["13px", { "lineHeight": "16px", "fontWeight": "500" }], "nav-label": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "caption": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "section-heading": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "26px", "fontWeight": "700" }], "nav-label-active": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "screen-title": ["34px", { "lineHeight": "40px", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-black/40 font-body text-body text-on-surface flex flex-col justify-end min-h-screen"><div class="flex-1 w-full" onclick="history.back()"></div><div class="w-full flex justify-center pb-space-xs"><button aria-label="Dismiss sheet" class="w-11 h-11 flex items-center justify-center" onclick="history.back()" type="button"><div class="w-9 h-1 rounded-full bg-white/70"></div></button></div><main class="flex flex-col relative w-full bg-surface rounded-t-xl px-margin pt-space-md pb-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col w-full pb-space-md">
+<!-- Top Bar Modal Header -->
+<div class="flex items-center justify-between w-full pb-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs mb-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-tertiary-dark font-badge text-badge">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+          Sensors Active · 60 FPS
+        </span>
+</div>
+<h1 class="font-headline-md text-headline-md text-text-primary tracking-tight">Barcode &amp; Price Scanner</h1>
+</div>
+<button aria-label="Close Scanner" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-text-primary active:scale-95 transition-transform" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<!-- Camera Viewfinder Simulation Box -->
+<div class="relative w-full rounded-xl bg-inverted overflow-hidden mt-space-sm flex flex-col items-center justify-between p-space-md min-h-[220px] shadow-sm select-none">
+<!-- Camera Overlay Corner Brackets & Controls -->
+<div class="w-full flex items-center justify-between z-10">
+<div class="flex items-center gap-1.5 px-2 py-1 rounded-full bg-black/40 backdrop-blur-sm text-surface-bright font-caption text-caption">
+<span class="material-symbols-outlined text-[15px] text-primary-container" style="font-variation-settings: 'FILL' 1;">videocam</span>
+<span>Back HD Cam</span>
+</div>
+<div class="flex items-center gap-2">
+<button aria-label="Toggle Torch" class="w-8 h-8 rounded-full bg-black/40 backdrop-blur-sm text-surface-bright flex items-center justify-center active:scale-90 transition-transform" id="torch-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">flash_on</span>
+</button>
+<button aria-label="Toggle Sound Feedback" class="w-8 h-8 rounded-full bg-black/40 backdrop-blur-sm text-surface-bright flex items-center justify-center active:scale-90 transition-transform" id="sound-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">volume_up</span>
+</button>
+</div>
+</div>
+<!-- Centered Scanner Target with Corner Reticles -->
+<div class="relative w-56 h-28 my-auto flex items-center justify-center">
+<!-- White Corner Reticle Markers (CSS-only aesthetic) -->
+<div class="absolute -top-1 -left-1 w-4 h-4 border-t-2 border-l-2 border-white rounded-tl-sm pointer-events-none"></div>
+<div class="absolute -top-1 -right-1 w-4 h-4 border-t-2 border-r-2 border-white rounded-tr-sm pointer-events-none"></div>
+<div class="absolute -bottom-1 -left-1 w-4 h-4 border-b-2 border-l-2 border-white rounded-bl-sm pointer-events-none"></div>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 border-b-2 border-r-2 border-white rounded-br-sm pointer-events-none"></div>
+<!-- Animated Yellow Scanning Reticle Line -->
+<div class="absolute inset-x-2 top-0 h-0.5 bg-primary-container shadow-[0_0_8px_#feca13] animate-[scanPulse_2s_ease-in-out_infinite]"></div>
+<!-- Realistic Barcode Graphic in Focus -->
+<div class="px-4 py-2 bg-white/95 rounded flex flex-col items-center justify-center shadow-inner">
+<div class="flex items-end gap-[2px] h-10 px-1">
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1.5 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-2 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1 h-full bg-black"></div>
+<div class="w-1.5 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1 h-full bg-black"></div>
+<div class="w-2 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1.5 h-full bg-black"></div>
+<div class="w-1 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-2 h-full bg-black"></div>
+<div class="w-0.5 h-full bg-black"></div>
+<div class="w-1 h-full bg-black"></div>
+</div>
+<span class="font-mono text-[9px] tracking-widest text-black mt-0.5">8 941100 234129</span>
+</div>
+</div>
+<!-- Scan Status Pill in Viewfinder -->
+<div class="z-10 flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary-container font-caption text-caption shadow-sm">
+<span class="material-symbols-outlined text-[15px]">qr_code_scanner</span>
+<span class="font-medium">Barcode Locked · Synced with Shelf Price</span>
+</div>
+</div>
+<!-- Instruction Subtext -->
+<p class="text-center font-caption text-caption text-text-secondary mt-2 mb-space-md">
+    Point camera at product barcode or shelf price-tag
+  </p>
+<!-- Scanned Result Card -->
+<div class="w-full bg-surface-container-low rounded-xl p-space-md flex flex-col gap-space-md">
+<!-- Verification Status Banner -->
+<div class="w-full flex items-center justify-between bg-surface-variant px-3 py-2 rounded-lg">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary-dark text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-badge text-badge text-tertiary-dark">Price &amp; Brand Match Confirmed</span>
+</div>
+<span class="font-caption text-caption text-text-secondary">Aisle 04 · Bay B</span>
+</div>
+<!-- Product Details Row -->
+<div class="flex items-center gap-space-md">
+<div class="relative w-16 h-20 rounded-lg overflow-hidden bg-surface-grey flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="A clean, studio-lit commercial product shot of Teer Soybean Oil 2L transparent yellow bottle with golden label sitting against an organized supermarket shelf backdrop with soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNF4u2nIgAlKpQFNPvJdNmWPx0pzwYtJbn6hSgTpr1Q_j0qx51ipSzeXUXLhHJiBkNyUFqVRmqdCoI-org0Yc0VNMydV8IUTgEiGrvdX4GNZK1z8rsSwvE-spyS7oxa-mAa1qvWTZbqfORxt-JFC9fVo9d3gNX4GdlONVcc883KLvO2ZLrf_y6wtFk9P9jI6aKvPOyyttP2YnArAUjY93sUSXc4EObH1-rMnKzJbI"/>
+<div class="absolute bottom-0 inset-x-0 bg-black/60 text-white font-mono text-[8px] text-center py-0.5 truncate px-1">
+          2 Liters
+        </div>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-1">
+<span class="text-secondary font-bold text-[11px] uppercase tracking-wider">Fortified Oil</span>
+<span class="text-text-secondary text-[11px]">·</span>
+<span class="text-text-secondary font-caption text-[11px] truncate">Teer Mills Ltd.</span>
+</div>
+<h2 class="font-headline-md text-[18px] leading-tight text-text-primary truncate">Teer Soybean Oil 2L</h2>
+<div class="flex items-center gap-1 mt-1 text-text-secondary font-mono text-[12px]">
+<span>UPC:</span>
+<span class="text-text-primary font-medium">894110023412</span>
+</div>
+</div>
+</div>
+<!-- Price Comparison Metric Grid -->
+<div class="grid grid-cols-3 gap-2 w-full pt-1">
+<!-- Shelf Price Card -->
+<div class="flex flex-col bg-surface rounded-lg p-2.5 shadow-sm text-center">
+<span class="font-caption text-[11px] text-text-secondary uppercase">Shelf Price</span>
+<span class="font-headline-md text-headline-md text-text-primary mt-0.5">৳370</span>
+<span class="inline-block mt-1 font-badge text-[10px] text-tertiary-dark bg-surface-container px-1.5 py-0.5 rounded-full truncate">
+          Optical Match
+        </span>
+</div>
+<!-- List Agreed Card -->
+<div class="flex flex-col bg-surface rounded-lg p-2.5 shadow-sm text-center">
+<span class="font-caption text-[11px] text-text-secondary uppercase">List Agreed</span>
+<span class="font-headline-md text-headline-md text-text-primary mt-0.5">৳370</span>
+<span class="inline-block mt-1 font-badge text-[10px] text-tertiary-dark bg-surface-container px-1.5 py-0.5 rounded-full truncate">
+          0% Variance
+        </span>
+</div>
+<!-- Required Qty Card -->
+<div class="flex flex-col bg-surface rounded-lg p-2.5 shadow-sm text-center">
+<span class="font-caption text-[11px] text-text-secondary uppercase">Required Qty</span>
+<span class="font-headline-md text-[16px] leading-[26px] text-text-primary mt-0.5 truncate">1 Bottle</span>
+<span class="inline-block mt-1 font-badge text-[10px] text-text-secondary bg-surface-container px-1.5 py-0.5 rounded-full truncate">
+          Unit Cap: 1/1
+        </span>
+</div>
+</div>
+</div>
+<!-- Manual Entry Trigger Accordion/Pill -->
+<div class="w-full mt-space-sm">
+<button class="w-full py-2.5 px-space-md rounded-lg bg-surface-container text-text-secondary flex items-center justify-between font-caption text-caption active:bg-surface-variant transition-colors" id="manual-toggle-btn" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">keyboard</span>
+<span>Cannot scan? Type barcode manually</span>
+</div>
+<span class="material-symbols-outlined text-[18px] transition-transform" id="manual-toggle-icon">expand_more</span>
+</button>
+<div class="hidden mt-2 flex gap-2" id="manual-input-panel">
+<input class="flex-1 bg-surface-container-high text-text-primary rounded-lg px-3 py-2 font-mono text-[14px] outline-none placeholder:text-text-secondary/60" placeholder="Enter 12 or 13 digit barcode..." type="number"/>
+<button class="px-4 py-2 bg-inverted text-white rounded-lg font-button-label text-[14px] active:scale-95 transition-transform" type="button">
+        Check
+      </button>
+</div>
+</div>
+<!-- Sticky Actions (Primary & Secondary) -->
+<div class="w-full flex flex-col gap-2 mt-space-lg">
+<button class="w-full py-3.5 px-space-md rounded-full bg-primary-container text-text-primary font-button-label text-button-label flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" id="mark-collected-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Mark as Collected in Checklist ✓</span>
+</button>
+<button class="w-full py-3 px-space-md rounded-full bg-surface-grey text-text-primary font-button-label text-button-label flex items-center justify-center gap-2 active:scale-[0.98] transition-transform" id="scan-another-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">barcode_scanner</span>
+<span>Scan Another Item</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple interactive controls for delight
+  const torchBtn = document.getElementById('torch-btn');
+  let torchOn = false;
+  torchBtn?.addEventListener('click', () => {
+    torchOn = !torchOn;
+    torchBtn.classList.toggle('text-primary-container', torchOn);
+    torchBtn.classList.toggle('bg-white/20', torchOn);
+  });
+
+  const manualToggleBtn = document.getElementById('manual-toggle-btn');
+  const manualInputPanel = document.getElementById('manual-input-panel');
+  const manualToggleIcon = document.getElementById('manual-toggle-icon');
+
+  manualToggleBtn?.addEventListener('click', () => {
+    const isHidden = manualInputPanel.classList.toggle('hidden');
+    manualToggleIcon.style.transform = isHidden ? 'rotate(0deg)' : 'rotate(180deg)';
+  });
+
+  const markCollectedBtn = document.getElementById('mark-collected-btn');
+  markCollectedBtn?.addEventListener('click', () => {
+    markCollectedBtn.innerHTML = `<span class="material-symbols-outlined text-[20px]">task_alt</span> Added to Checklist!`;
+    markCollectedBtn.classList.add('bg-tertiary-fixed', 'text-on-tertiary-fixed');
+    setTimeout(() => {
+      history.back();
+    }, 600);
+  });
+</script></main></body></html>

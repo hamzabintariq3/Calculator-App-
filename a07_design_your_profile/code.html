@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'tertiary-dark': '#1F6876', 'on-tertiary-container': '#00626e', 'on-surface-variant': '#4e4632', 'on-secondary-fixed': '#231b00', 'primary': '#755b00', 'error': '#ba1a1a', 'primary-dark': '#725B00', 'secondary-container': '#ffda5c', 'error-container': '#ffdad6', 'secondary-fixed-dim': '#e7c348', 'primary-fixed': '#ffe08f', 'surface-container-lowest': '#ffffff', 'inverse-surface': '#2d3136', 'background': '#f7f9ff', 'on-primary-fixed': '#241a00', 'inverse-on-surface': '#eef1f8', 'on-primary-container': '#6e5600', 'surface-container-highest': '#dfe2e9', 'outline': '#807660', 'inverse-primary': '#f3c000', 'on-primary': '#ffffff', 'on-tertiary-fixed-variant': '#004f58', 'on-surface': '#181c21', 'secondary-fixed': '#ffe07f', 'tertiary-fixed': '#9af0ff', 'on-tertiary': '#ffffff', 'inverted': '#2D3136', 'tertiary': '#006875', 'surface-tint': '#755b00', 'on-error-container': '#93000a', 'surface-container': '#ebeef5', 'on-secondary-fixed-variant': '#564500', 'error-red': '#B21612', 'surface-container-low': '#f1f4fb', 'surface-dim': '#d7dae1', 'secondary': '#725c00', 'text-secondary': '#4D4631', 'primary-fixed-dim': '#f3c000', 'outline-variant': '#d2c5ab', 'tertiary-container': '#00e5fe', 'surface-bright': '#f7f9ff', 'surface-container-high': '#e5e8ef', 'surface-variant': '#dfe2e9', 'tag-blue-grey': '#CCD6E5', 'on-secondary': '#ffffff', 'on-secondary-container': '#755f00', 'surface-grey': '#E5E8EF', 'surface': '#FBFCFC', 'on-tertiary-fixed': '#001f24', 'text-primary': '#000000', 'tertiary-fixed-dim': '#00daf2', 'on-background': '#181c21', 'primary-container': '#feca13', 'on-error': '#ffffff', 'on-primary-fixed-variant': '#584400' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-lg': '24px', 'gutter': '12px', 'space-md': '16px', 'space-xs': '4px', 'margin': '20px', 'space-sm': '8px', 'space-xl': '32px' }, fontFamily: { 'headline-md': ['Inter'], 'caption': ['Inter'], 'nav-label': ['Inter'], 'screen-title': ['Inter'], 'body': ['Inter'], 'headline-lg': ['Inter'], 'button-label': ['Inter'], 'badge': ['Inter'], 'section-heading': ['Inter'], 'nav-label-active': ['Inter'] }, fontSize: { 'headline-md': ['20px', { lineHeight: '26px', fontWeight: '700' }], 'caption': ['13px', { lineHeight: '18px', fontWeight: '400' }], 'nav-label': ['12px', { lineHeight: '16px', fontWeight: '400' }], 'screen-title': ['34px', { lineHeight: '40px', fontWeight: '700' }], 'body': ['16px', { lineHeight: '24px', fontWeight: '400' }], 'headline-lg': ['22px', { lineHeight: '28px', fontWeight: '700' }], 'button-label': ['16px', { lineHeight: '24px', fontWeight: '600' }], 'badge': ['13px', { lineHeight: '16px', fontWeight: '500' }], 'section-heading': ['24px', { lineHeight: '32px', fontWeight: '700' }], 'nav-label-active': ['12px', { lineHeight: '16px', fontWeight: '600' }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-body text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><button aria-label="Go back" class="w-11 h-11 -ml-space-sm flex items-center justify-center text-on-surface hover:text-primary transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex-1 px-space-xs text-center"><span class="font-headline-md text-headline-md text-on-surface line-clamp-1">Design Your Profile</span></div><div class="flex items-center gap-space-xs"><button class="h-11 px-space-xs flex items-center justify-center font-button-label text-caption text-text-secondary hover:text-on-surface transition-colors" type="button">Skip</button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface"><div class="flex flex-col w-full pb-8">
+<!-- Top Context Navigation -->
+<div class="flex items-center justify-between pt-1 pb-4">
+<button aria-label="Go back" class="w-9 h-9 rounded-full bg-surface-grey flex items-center justify-center text-on-surface hover:opacity-80 active:scale-95 transition-all" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+<div class="px-3 py-1 rounded-full bg-surface-grey flex items-center gap-1.5 shadow-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-badge text-badge text-text-secondary tracking-tight">Step 2 of 3</span>
+</div>
+<button class="font-caption text-caption text-text-secondary hover:text-on-surface transition-colors py-1 px-1" type="button">
+      Skip for Now
+    </button>
+</div>
+<!-- Header Block -->
+<div class="flex flex-col gap-1.5 mb-6">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight text-[26px] leading-[32px]">
+      Design Your Profile
+    </h1>
+<p class="font-body text-caption text-text-secondary leading-relaxed">
+      Set up your Finder identity to personalize shopping lists and nearby store recommendations.
+    </p>
+</div>
+<!-- Avatar Upload Section -->
+<div class="flex flex-col items-center justify-center mb-6">
+<div class="relative group cursor-pointer active:scale-95 transition-transform" id="avatarPicker">
+<div class="w-24 h-24 rounded-full p-1 flex items-center justify-center bg-primary-container/20">
+<div class="w-full h-full rounded-full bg-surface-grey flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-outline text-[50px] select-none" style="font-variation-settings: 'FILL' 1;">
+            person
+          </span>
+</div>
+</div>
+<button aria-label="Upload photo" class="absolute bottom-0 right-0 w-8 h-8 rounded-full bg-primary-container text-on-surface flex items-center justify-center shadow-md hover:bg-secondary-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+</button>
+</div>
+<div class="text-center mt-2.5">
+<span class="font-button-label text-caption font-semibold text-on-surface block">
+        Upload Profile Photo
+      </span>
+<span class="font-caption text-[12px] text-text-secondary">
+        Tap to choose from gallery
+      </span>
+</div>
+</div>
+<!-- Form Fields Stack -->
+<div class="flex flex-col gap-4">
+<!-- Field 1: Full Name -->
+<div class="flex flex-col gap-1.5">
+<label class="font-badge text-caption font-semibold text-on-surface" for="fullName">
+        Full Name
+      </label>
+<div class="h-13 bg-surface-grey rounded-lg px-3.5 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2.5 flex-1 min-w-0 mr-2">
+<span class="material-symbols-outlined text-outline text-[20px]">badge</span>
+<input class="bg-transparent font-body text-body text-on-surface w-full focus:outline-none placeholder:text-text-secondary truncate" id="fullName" placeholder="Enter your name" type="text" value="Hamza Bin Tariq"/>
+</div>
+<div class="w-5 h-5 rounded-full bg-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface text-[14px] font-bold">check</span>
+</div>
+</div>
+</div>
+<!-- Field 2: Username -->
+<div class="flex flex-col gap-1.5">
+<label class="font-badge text-caption font-semibold text-on-surface" for="username">
+        Username
+      </label>
+<div class="h-13 bg-surface-grey rounded-lg px-3.5 flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-1.5 flex-1 min-w-0 mr-2">
+<span class="font-body text-body font-semibold text-text-secondary select-none">@</span>
+<input class="bg-transparent font-body text-body text-on-surface w-full focus:outline-none placeholder:text-text-secondary truncate" id="username" placeholder="handle" type="text" value="hamza_tariq"/>
+</div>
+<div class="px-2.5 py-0.5 rounded-full bg-surface-container flex items-center gap-1 shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-[#1F6876]"></span>
+<span class="font-badge text-[11px] font-semibold text-tertiary-dark uppercase tracking-wider">Available</span>
+</div>
+</div>
+</div>
+<!-- Field 3: Default Shopping Neighborhood Dropdown -->
+<div class="flex flex-col gap-1.5">
+<label class="font-badge text-caption font-semibold text-on-surface">
+        Default Shopping Neighborhood
+      </label>
+<button class="w-full h-13 bg-surface-grey rounded-lg px-3.5 flex items-center justify-between text-left shadow-sm active:opacity-90 transition-opacity" type="button">
+<div class="flex items-center gap-2.5 min-w-0 mr-2">
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0">location_on</span>
+<span class="font-body text-body text-on-surface truncate">Dhanmondi, Dhaka</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px] shrink-0">arrow_drop_down</span>
+</button>
+</div>
+<!-- Field 4: Primary Shopping Focus Multi-Select -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between">
+<label class="font-badge text-caption font-semibold text-on-surface">
+          Primary Shopping Focus
+        </label>
+<span class="font-caption text-[11px] text-text-secondary">Multi-select</span>
+</div>
+<div class="flex flex-wrap gap-2" id="interestPills">
+<!-- Pill 1: Selected -->
+<button class="focus-pill px-3.5 py-2 rounded-full bg-primary-container text-on-surface font-badge text-caption font-semibold flex items-center gap-1.5 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">shopping_cart</span>
+<span>Groceries &amp; Pantry</span>
+</button>
+<!-- Pill 2: Selected -->
+<button class="focus-pill px-3.5 py-2 rounded-full bg-primary-container text-on-surface font-badge text-caption font-semibold flex items-center gap-1.5 active:scale-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">medication</span>
+<span>Pharmacy &amp; Health</span>
+</button>
+<!-- Pill 3: Unselected -->
+<button class="focus-pill px-3.5 py-2 rounded-full bg-surface-grey text-on-surface font-badge text-caption font-medium flex items-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-outline text-[16px]">local_mall</span>
+<span>Fresh Bazar</span>
+</button>
+<!-- Pill 4: Unselected -->
+<button class="focus-pill px-3.5 py-2 rounded-full bg-surface-grey text-on-surface font-badge text-caption font-medium flex items-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-outline text-[16px]">devices</span>
+<span>Electronics</span>
+</button>
+</div>
+</div>
+<!-- Security & Privacy Toggle Card -->
+<div class="mt-2 bg-surface-container-low rounded-xl p-4 flex items-start justify-between gap-3 shadow-sm">
+<div class="flex gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-container/30 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-surface text-[20px]" style="font-variation-settings: 'FILL' 1;">
+            shield
+          </span>
+</div>
+<div class="flex flex-col">
+<span class="font-button-label text-caption font-bold text-on-surface">Private Profile</span>
+<p class="font-caption text-[12px] text-text-secondary leading-snug mt-0.5">
+            Keep my shopping lists and receipt ledgers private by default.
+          </p>
+</div>
+</div>
+<!-- Custom Toggle -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
+<input checked="" class="sr-only peer" id="privacyToggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container shadow-inner"></div>
+</label>
+</div>
+</div>
+<!-- Primary Action CTA -->
+<div class="mt-6 pt-2">
+<button class="w-full h-[52px] bg-primary-container hover:bg-secondary-container active:scale-[0.98] transition-all rounded-lg flex items-center justify-center gap-2 shadow-sm" type="button">
+<span class="font-button-label text-button-label font-bold text-on-surface">
+        Complete Profile
+      </span>
+<span class="material-symbols-outlined text-on-surface text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<script>
+  // Simple multi-select pill toggle micro-interaction
+  document.querySelectorAll('.focus-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      const isSelected = pill.classList.contains('bg-primary-container');
+      if (isSelected) {
+        pill.classList.remove('bg-primary-container', 'font-semibold', 'shadow-sm');
+        pill.classList.add('bg-surface-grey', 'font-medium');
+      } else {
+        pill.classList.remove('bg-surface-grey', 'font-medium');
+        pill.classList.add('bg-primary-container', 'font-semibold', 'shadow-sm');
+      }
+    });
+  });
+</script></main></body></html>

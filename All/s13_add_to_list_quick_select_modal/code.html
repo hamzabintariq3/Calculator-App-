@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverted": "#2D3136", "outline-variant": "#d2c5ab", "surface-container-low": "#f1f4fb", "background": "#f7f9ff", "inverse-on-surface": "#eef1f8", "surface-bright": "#f7f9ff", "tertiary-fixed-dim": "#00daf2", "secondary-container": "#ffda5c", "surface": "#FBFCFC", "surface-grey": "#E5E8EF", "on-tertiary": "#ffffff", "text-primary": "#000000", "surface-dim": "#d7dae1", "on-primary-fixed": "#241a00", "on-secondary-fixed": "#231b00", "surface-container-highest": "#dfe2e9", "primary-container": "#feca13", "inverse-surface": "#2d3136", "on-primary-fixed-variant": "#584400", "surface-container-lowest": "#ffffff", "on-error-container": "#93000a", "secondary": "#725c00", "on-secondary": "#ffffff", "on-secondary-container": "#755f00", "tertiary": "#006875", "primary-fixed": "#ffe08f", "error-red": "#B21612", "tag-blue-grey": "#CCD6E5", "primary-dark": "#725B00", "on-tertiary-container": "#00626e", "on-surface": "#181c21", "on-primary-container": "#6e5600", "on-tertiary-fixed": "#001f24", "tertiary-fixed": "#9af0ff", "on-tertiary-fixed-variant": "#004f58", "surface-container-high": "#e5e8ef", "error": "#ba1a1a", "surface-tint": "#755b00", "tertiary-dark": "#1F6876", "outline": "#807660", "error-container": "#ffdad6", "tertiary-container": "#00e5fe", "surface-variant": "#dfe2e9", "inverse-primary": "#f3c000", "on-primary": "#ffffff", "on-surface-variant": "#4e4632", "text-secondary": "#4D4631", "primary": "#755b00", "on-background": "#181c21", "secondary-fixed": "#ffe07f", "secondary-fixed-dim": "#e7c348", "primary-fixed-dim": "#f3c000", "on-secondary-fixed-variant": "#564500", "on-error": "#ffffff", "surface-container": "#ebeef5" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter": "12px", "space-sm": "8px", "space-lg": "24px", "space-xl": "32px", "space-md": "16px", "margin": "20px", "space-xs": "4px" }, "fontFamily": { "screen-title": ["Inter"], "body": ["Inter"], "caption": ["Inter"], "button-label": ["Inter"], "headline-md": ["Inter"], "nav-label-active": ["Inter"], "section-heading": ["Inter"], "badge": ["Inter"], "nav-label": ["Inter"], "headline-lg": ["Inter"] }, "fontSize": { "screen-title": ["34px", { "lineHeight": "40px", "fontWeight": "700" }], "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "caption": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "button-label": ["16px", { "lineHeight": "24px", "fontWeight": "600" }], "headline-md": ["20px", { "lineHeight": "26px", "fontWeight": "700" }], "nav-label-active": ["12px", { "lineHeight": "16px", "fontWeight": "600" }], "section-heading": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "badge": ["13px", { "lineHeight": "16px", "fontWeight": "500" }], "nav-label": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-xs"><button aria-label="Go back" class="min-w-[44px] min-h-[44px] -ml-2 flex items-center justify-center text-text-primary rounded-full hover:bg-surface-grey transition-colors" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight truncate max-w-[200px]">Need Details</h1></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full relative -mx-margin px-margin pb-6">
+<!-- Mock Background Parent Screen Context (Simulating underlying view behind sheet) -->
+<div aria-hidden="true" class="fixed inset-0 bg-inverted/40 backdrop-blur-[2px] z-10 transition-opacity" onclick="history.back()"></div>
+<!-- Bottom Sheet Container -->
+<section class="relative z-20 mt-auto bg-surface rounded-t-[24px] shadow-xl overflow-hidden flex flex-col pt-3 pb-4">
+<!-- Drag Handle Indicator -->
+<div class="w-full flex justify-center pb-2 cursor-grab active:cursor-grabbing">
+<div class="w-9 h-1 bg-surface-variant rounded-full"></div>
+</div>
+<!-- Modal Header -->
+<div class="px-5 pt-1 pb-3 flex items-start justify-between">
+<div class="flex flex-col pr-4 min-w-0">
+<h2 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Add to List</h2>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Select destination for Farm Fresh Brown Eggs (12 pcs)</p>
+</div>
+<button aria-label="Close modal" class="w-8 h-8 rounded-full bg-surface-grey text-text-primary flex items-center justify-center shrink-0 hover:bg-surface-dim transition-colors" onclick="history.back()" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<!-- Product Summary Card -->
+<div class="px-5 mb-4">
+<div class="bg-surface-container-low rounded-xl p-3 flex items-center gap-3">
+<div class="w-14 h-14 rounded-lg bg-surface-grey overflow-hidden shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Close up photography of a rustic brown craft carton containing fresh organic brown eggs with golden warm ambient kitchen morning lighting, soft depth of field, high end grocery packaging style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzbdB7HRIafPHKWkZpHdzNP0yOULgMEeOL7A60zkOFXMHjPK3ISYS0L3J1NQId6ov9SGfvSeUwRMst6ISpQ8REA700jquF-8EeiePVXx_si1Un6ypFerkYTz8JGzE_6oupDmpl17BoaGt3moEMPVlde-ARC_JTO0swWHcum_0TD17x5LFI_ZuQSw5eBimfAqrCnAQWzCCO_6aUyQkqDBFS99iXcLNdauSubd5Hing"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="font-button-label text-caption text-text-primary truncate">Farm Fresh Brown Eggs</span>
+<span class="bg-tag-blue-grey text-inverted font-badge text-[10px] px-1.5 py-0.5 rounded-full uppercase tracking-wider shrink-0">Verified</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-caption text-caption text-text-secondary">Pack of 12 pcs</span>
+<span class="font-headline-md text-body text-text-primary font-bold">৳170</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Lists Selection Group -->
+<div class="px-5 flex flex-col gap-2.5 max-h-[406px] overflow-y-auto">
+<span class="font-badge text-caption font-semibold text-text-secondary uppercase tracking-wider text-[11px] mb-0.5">Available Lists</span>
+<!-- Active Hero Target List -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl bg-surface-container border-2 border-primary-container cursor-pointer transition-all duration-150 select-none">
+<input checked="" class="sr-only peer" name="destination_list" onchange="updateCTA('Weekly Grocery Bazar', '৳170')" type="radio" value="weekly_grocery"/>
+<div class="flex items-start gap-3 min-w-0 pr-2">
+<div class="w-9 h-9 rounded-full bg-primary-container/30 text-primary-dark flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">local_mall</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-body text-text-primary font-semibold truncate">Weekly Grocery Bazar</span>
+<span class="bg-primary-container text-on-primary-container font-badge text-[11px] px-2 py-0.5 rounded-full font-bold">Active</span>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">4 items • Dhanmondi stores matched</p>
+<span class="font-caption text-caption text-primary-dark font-medium mt-1">Est. total: ৳1,095</span>
+</div>
+</div>
+<!-- Custom Radio Button -->
+<div class="w-6 h-6 rounded-full bg-primary-container text-black flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[16px] font-bold">check</span>
+</div>
+</label>
+<!-- Other List 1 -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer select-none">
+<input class="sr-only peer" name="destination_list" onchange="updateCTA('Monthly Pantry Refill', '৳170')" type="radio" value="monthly_pantry"/>
+<div class="flex items-start gap-3 min-w-0 pr-2">
+<div class="w-9 h-9 rounded-full bg-surface-grey text-text-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-md text-body text-text-primary font-medium truncate">Monthly Pantry Refill</span>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Planned for Friday • 12 items</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-surface-grey border border-outline-variant/30 flex items-center justify-center shrink-0 peer-checked:bg-primary-container peer-checked:text-black">
+<span class="material-symbols-outlined text-[16px] font-bold hidden peer-checked:inline-block">check</span>
+</div>
+</label>
+<!-- Other List 2 -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer select-none">
+<input class="sr-only peer" name="destination_list" onchange="updateCTA('Daily Kitchen Refill', '৳170')" type="radio" value="daily_kitchen"/>
+<div class="flex items-start gap-3 min-w-0 pr-2">
+<div class="w-9 h-9 rounded-full bg-surface-grey text-text-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">kitchen</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-body text-text-primary font-medium truncate">Daily Kitchen Refill</span>
+<span class="bg-surface-dim text-on-surface-variant font-badge text-[10px] px-1.5 py-0.5 rounded-full">Completed</span>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Completed • 4 items</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-surface-grey border border-outline-variant/30 flex items-center justify-center shrink-0 peer-checked:bg-primary-container peer-checked:text-black">
+<span class="material-symbols-outlined text-[16px] font-bold hidden peer-checked:inline-block">check</span>
+</div>
+</label>
+<!-- Other List 3 -->
+<label class="relative flex items-center justify-between p-3.5 rounded-xl bg-surface-container-low hover:bg-surface-container transition-all cursor-pointer select-none">
+<input class="sr-only peer" name="destination_list" onchange="updateCTA('Party &amp; BBQ Night', '৳170')" type="radio" value="bbq_night"/>
+<div class="flex items-start gap-3 min-w-0 pr-2">
+<div class="w-9 h-9 rounded-full bg-surface-grey text-text-secondary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">outdoor_grill</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-headline-md text-body text-text-primary font-medium truncate">Party &amp; BBQ Night</span>
+<span class="bg-surface-dim text-on-surface-variant font-badge text-[10px] px-1.5 py-0.5 rounded-full">Draft</span>
+</div>
+<p class="font-caption text-caption text-text-secondary truncate mt-0.5">Draft • 6 items</p>
+</div>
+</div>
+<div class="w-6 h-6 rounded-full bg-surface-grey border border-outline-variant/30 flex items-center justify-center shrink-0 peer-checked:bg-primary-container peer-checked:text-black">
+<span class="material-symbols-outlined text-[16px] font-bold hidden peer-checked:inline-block">check</span>
+</div>
+</label>
+<!-- Quick Action: Create New Custom List -->
+<button class="w-full flex items-center justify-between p-3.5 rounded-xl bg-surface-grey hover:bg-surface-dim transition-colors text-left mt-1" type="button">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-lowest text-text-primary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</div>
+<span class="font-button-label text-body text-text-primary">Create New Custom List</span>
+</div>
+<span class="material-symbols-outlined text-text-secondary text-[20px]">chevron_right</span>
+</button>
+<!-- Proximity Alert Setting Switch -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low mt-1">
+<div class="flex items-start gap-2.5 pr-3 min-w-0">
+<span class="material-symbols-outlined text-primary-dark text-[20px] shrink-0 mt-0.5">near_me</span>
+<div class="flex flex-col min-w-0">
+<span class="font-caption text-caption font-semibold text-text-primary">Proximity alert</span>
+<span class="font-caption text-[11px] text-text-secondary leading-tight mt-0.5">Ping when near Dhanmondi 27 shops with this item</span>
+</div>
+</div>
+<!-- Accessible Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" id="proximityToggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-dim peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+<!-- Bottom Primary CTA -->
+<div class="px-5 pt-4 mt-2">
+<button class="w-full h-13 py-3.5 px-4 rounded-full bg-primary-container text-black font-button-label text-button-label flex items-center justify-center gap-2 shadow-sm active:scale-[0.98] transition-transform" id="confirmButton" onclick="handleConfirm()" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span class="truncate font-semibold" id="ctaText">Add to “Weekly Grocery Bazar” (৳170)</span>
+</button>
+</div>
+</section>
+</div>
+<script>
+  function updateCTA(listName, price) {
+    const ctaText = document.getElementById('ctaText');
+    if (ctaText) {
+      ctaText.innerHTML = `Add to &ldquo;${listName}&rdquo; (${price})`;
+    }
+  }
+
+  function handleConfirm() {
+    const btn = document.getElementById('confirmButton');
+    if (btn) {
+      btn.classList.add('opacity-80', 'pointer-events-none');
+      btn.innerHTML = `<span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span><span>Added Successfully</span>`;
+      setTimeout(() => {
+        history.back();
+      }, 400);
+    }
+  }
+</script></main></body></html>

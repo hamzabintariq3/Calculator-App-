@@ -1,0 +1,500 @@
+NEEDASK MOBILE APP — INFORMATION ARCHITECTURE & CONNECTION MAP
+1. Screen Inventory (34 Screens)
+The 34 unique screens in this project represent the customer journey across exploration, search, list curation, multi-store routing, in-store collecting, checkout receipts, profile ID, and modal utilities.
+
+ID	Current Screen Name	Purpose	Main User Action
+S01	NeedAsk — My Lists (WattVision Theme)	Hub for saved lists & template starts	Tap "Create New List" or a saved list card
+S02	NeedAsk — My Lists (Empty State)	Zero-data onboarding state for lists	Tap "Create New List" or "Use Template"
+S03	NeedAsk — New List Editor	Add/edit list items, quantities & notes	Tap "Find Nearby Stores"
+S04	Nearby Stores Matching	Compare nearby shops by item stock match	Tap "Start Route" or "View Multi-Store Plan"
+S05	Multi Store Route Planner	Multi-stop sequence with itinerary breakdown	Tap "Accept Route & Start List Direction"
+S06	Turn By Turn Store Navigation	Walking directions to active store stop	Tap "Arrived at Store — Open Checklist"
+S07	In Store Collection Checklist	Interactive shelf checklist for current stop	Tap "Complete Stop 1 & Go to Stop 2" / Scan
+S08	Shopping Trip Completed & Receipt	Summary of trip savings, total & feedback	Tap "Download Digital Receipt PDF" / Feedback
+S09	Search and Discovery Hub	Multi-modal search (Text, Voice, Lens, Barcode)	Search product/store or tap category/trend
+S10	Interactive Local Map	Spatial map with radius & store pins	Tap store pin to inspect drawer / "Get Direction"
+S11	Shop and Listing Details Page	Store profile, hours, amenities & inventory	Tap "Pre-Order Pickup" or "Call Store"
+S12	User Profile and Finders NeedAsk ID	Profile, Master Pass QR, loyalty & settings	Tap "Share My Finder QR" or manage settings
+S13	Add to List — Quick Select Modal	Pick which list receives a product	Tap "Add to 'Weekly Grocery Bazar'"
+S14	Item Customization & Special Note Modal	Customize grain grade, packing & shop memo	Tap "Update Item in List"
+S15	Smart Voice & Quick-Add Modal	Voice input & bilingual parser for quick adding	Tap "Add 2 Items to List"
+S16	Mega List Template Customizer Modal	Configure and bulk-import template items	Tap "Import 16 Selected Items"
+S17	List Share & Export Sheet	Clone list via QR, WhatsApp or peer invite	Tap "Copy Live Share Link" / Share
+S18	List Reminder & Geofence Alarm Modal	Set bazar target day, alarm & geofence	Tap "Save Smart Reminder"
+S19	List Duplicate, Reset & Archive Modal	Reorder, merge, reset ticks, or archive list	Tap "Execute: Duplicate & Re-order"
+S20	Store Filter & Sort Sheet	Filter stores by stock %, distance & status	Tap "Apply Filters"
+S21	Store Inventory & Price Breakdown Modal	Inspect single-store aisle breakdown & totals	Tap "Select This Store & Route"
+S22	Store Quick-Preview & Inventory Peek Modal	Map pin drawer previewing in-stock items	Tap "Reserve & Pre-Order for Pickup"
+S23	Search Radius & Location Selector Modal	Switch preset hubs (Home, Work) & radius	Tap radius pin / preset selection
+S24	Transit Mode & Rickshaw Fare Modal	Compare Walking vs Rickshaw fare & time	Tap "Confirm Transit Plan & Start Navigation"
+S25	Route Reorder & Optimization Modal	Re-sequence stops and optimization strategy	Tap "Update Route Plan"
+S26	Navigation Reroute & Incident Report Modal	Detour bypass around road digging/traffic	Tap "Apply Reroute & Update Navigation"
+S27	Store Arrival & Pickup Code Modal	Arrival token & barcode to show counter clerk	Present token #ND-782 / Tap Enlarge
+S28	In-Store Barcode & Price Scanner Modal	Viewfinder to scan shelf tag and verify price	Tap "Mark as Collected in Checklist"
+S29	In-Store Shelf Substitution Modal	In-store alternative when shelf item is missing	Tap "Confirm Swap in Checklist (+৳5)"
+S30	Emergency Alternative and Stock Swap Modal	Medical generic bio-equivalent stock swap	Tap "Confirm & Swap ⇄"
+S31	In-Store Spontaneous Item Quick-Add Modal	Quick counter/impulse items to add mid-trip	Tap "Add to Stop 1 Checklist"
+S32	Store Rating & Review Modal	Emoji sentiment rating & photo receipt proof	Tap rating stars / submit review tags
+S33	Receipt Audit & Split-Bill Modal	Roommate bill split & WhatsApp share	Tap "Share Split Request via WhatsApp"
+S34	Master QR Pass & Loyalty Modal	Fullscreen dynamic Master Pass QR & token	Tap "Copy" manual token / scan at POS
+2. Screen Connections
+S01: NeedAsk — My Lists (WattVision Theme)
+Comes from: S03 (Back icon), S08 (Archive Trip), S09/S10/S12 (Bottom Nav "Lists" tab).
+Goes to:
+Tap "Create New List" card ➔ S03 (full screen)
+Tap template card ("Weekly Grocery") ➔ S16 (bottom sheet)
+Tap saved list card ("Friday Bazar Market") ➔ S03 (full screen)
+Tap list card options / overflow (implied) ➔ S17 or S19 (bottom sheet)
+Tap Bottom Nav: "Explore" ➔ S09, "Map" ➔ S10, "Profile" ➔ S12 (full screen)
+Carries data: Selected list_id, list metadata (title, item count, status).
+S02: NeedAsk — My Lists (Empty State)
+Comes from: System launch when user has 0 saved lists, or after deleting/archiving all lists in S19.
+Goes to:
+Tap "Create New List" button ➔ S03 (full screen)
+Tap "Use Template" button on any template card ➔ S16 (bottom sheet)
+Tap Bottom Nav: "Explore" ➔ S09, "Map" ➔ S10, "Profile" ➔ S12 (full screen)
+Carries data: Empty state flag or initial template category ID.
+S03: NeedAsk — New List Editor
+Comes from: S01 (Tap "+ Create New List" or saved card), S02 (Tap "+ Create New List"), S16 (Import template).
+Goes to:
+Tap back arrow < ➔ S01 (full screen)
+Tap "Save" top button / "Save Draft" ➔ S01 (full screen)
+Tap barcode icon inside search field ➔ S15 (dialog / bottom sheet)
+Tap search field suggestion chip ("+ Miniket Rice") ➔ Stays on same screen (appends item)
+Tap item card pencil / details ("Miniket Rice") ➔ S14 (dialog / bottom sheet)
+Tap item trash icon ➔ Stays on same screen (deletes item)
+Tap quantity steppers (-, +) ➔ Stays on same screen (updates quantity)
+Tap "Find Nearby Stores ➔" ➔ S04 (full screen)
+Carries data: Full list payload (items array, target quantities, quality notes, estimated item count).
+S04: Nearby Stores Matching
+Comes from: S03 (Tap "Find Nearby Stores ➔").
+Goes to:
+Tap back arrow < ➔ S03 (full screen)
+Tap filter chip / search radius icon ➔ S20 (bottom sheet)
+Tap store details icon / card ("Shwapno Express") ➔ S21 (bottom sheet) or S11 (full screen)
+Tap primary "Start Route ➔" ➔ S06 (full screen)
+Tap "View Multi-Store Plan ➔" (Smart Split Planner) ➔ S05 (full screen)
+Tap "Inspect Availability ➔" on Al-Madina ➔ S21 (bottom sheet)
+Tap bottom "Proceed ➔" ➔ S05 (full screen)
+Carries data: Selected store_id (single store) OR route_plan_id (multi-store split), item availability breakdown.
+S05: Multi Store Route Planner
+Comes from: S04 (Tap "View Multi-Store Plan ➔" or "Proceed ➔").
+Goes to:
+Tap back arrow < ➔ S04 (full screen)
+Tap walking info / advisory banner ➔ S24 (bottom sheet)
+Tap "Alternative Optimization Plans" (Least Walking / Lowest Price) ➔ S25 (bottom sheet)
+Tap primary "Accept Route & Start List Direction" ➔ S06 (full screen)
+Tap bottom action bar "Proceed ➔" ➔ S06 (full screen)
+Carries data: Finalized multi-stop routing itinerary (ordered stops, item allocations per stop, transit mode).
+S06: Turn By Turn Store Navigation
+Comes from: S04 (Tap "Start Route ➔"), S05 (Tap "Accept Route & Start List Direction").
+Goes to:
+Tap back arrow < ➔ S05 (full screen)
+Tap "Report Store Issue" / Obstruction ➔ S26 (bottom sheet)
+Tap "Arrived at Store — Open Checklist" ➔ S07 (full screen)
+Tap proximity trigger when <20m away ➔ S27 (bottom sheet)
+Tap "Skip Stop" ➔ Stays on same screen (recalculates to Stop 2)
+Tap bottom summary bar "Start" ➔ Stays on same screen (initiates GPS guidance)
+Carries data: Active stop ID (Stop 1: Al-Madina General Store), list items assigned to Stop 1.
+S07: In Store Collection Checklist
+Comes from: S06 (Tap "Arrived at Store — Open Checklist").
+Goes to:
+Tap back arrow < ➔ S06 (full screen)
+Tap item checkbox / "Mark Done" ➔ Stays on same screen (updates progress bar from 66% to 100%)
+Tap "Need Alternate?" or "Missing Farm Fresh Eggs?" banner ➔ S29 (bottom sheet)
+Tap "Scan Shelf Barcode" ➔ S28 (bottom sheet)
+Tap quick impulse add / counter quick-pick ➔ S31 (bottom sheet)
+Tap "Complete Stop 1 & Go to Stop 2 ➔" ➔ S06 (full screen, showing Stop 2 guidance)
+Tap final "Proceed / Ready for Checkout ➔" (when all stops done) ➔ S08 (full screen)
+Carries data: Checked item IDs, swapped item IDs, final basket total, completed stops tally.
+S08: Shopping Trip Completed & Receipt
+Comes from: S07 (Tap "Complete Stop 2 & Checkout").
+Goes to:
+Tap back arrow < ➔ S07 (full screen)
+Tap "Download Digital Receipt PDF" ➔ S33 (bottom sheet)
+Tap "Share Proof" / "Share Split" ➔ S33 (bottom sheet)
+Tap "Store Feedback" stars / tag chips ➔ S32 (bottom sheet)
+Tap "Archive Trip" ➔ S01 (full screen)
+Tap "Proceed ➔" ➔ S01 (full screen)
+Carries data: Receipt number (#NA-8842-DHN), blockchain audit hash, total spent (৳1,095), XP earned (+60).
+S09: Search and Discovery Hub
+Comes from: Bottom Nav "Discovery" / "Explore" tab on S01, S02, S10, S12.
+Goes to:
+Tap "Active Search Radius" chip ("Dhanmondi, 2.0 km") ➔ S23 (bottom sheet)
+Tap search mode buttons: "Voice" ➔ S15 (dialog), "Barcode" ➔ S28 (dialog), "Text" ➔ Stays on same screen
+Tap category card ("Groceries & Pantry", "Pharmacy") ➔ S10 (full screen filtered) or S11 (full screen)
+Tap trending item card ("Eggs", "Teer Soybean Oil") ➔ S13 (bottom sheet)
+Tap "View Radar ➔" banner ➔ S10 (full screen)
+Tap Bottom Nav: "Radar Map" ➔ S10, "Profile ID" ➔ S12, "Lists" ➔ S01 (full screen)
+Carries data: Query keywords, selected category ID, search radius value.
+S10: Interactive Local Map
+Comes from: S09 (Tap "View Radar"), Bottom Nav "Radar Map" tab on S01, S02, S09, S12.
+Goes to:
+Tap radius slider / indicator ("1.5 km") ➔ S23 (bottom sheet)
+Tap map store marker (Al-Madina, Lazz Pharma) ➔ S22 (bottom sheet)
+Tap "View Profile" in drawer ➔ S11 (full screen)
+Tap "Get Direction" in drawer ➔ S06 (full screen)
+Tap Bottom Nav: "Discovery" ➔ S09, "Profile ID" ➔ S12, "Lists" ➔ S01 (full screen)
+Carries data: Selected store_id, map coordinate pin, active radius (1.5 km).
+S11: Shop and Listing Details Page
+Comes from: S04 (Tap store name), S10 (Tap "View Profile"), S09 (Tap store search result).
+Goes to:
+Tap back arrow < ➔ S10 or S04 (full screen)
+Tap share icon ➔ S17 (bottom sheet)
+Tap + Add on inventory items ("Miniket Rice") ➔ S13 (bottom sheet)
+Tap "Pre-Order Pickup" ➔ S27 (bottom sheet)
+Tap "Call Store" ➔ Stays on same screen (triggers device tel prompt)
+Carries data: Store profile data (store_id, inventory array, hours, verified amenities).
+S12: User Profile and Finders NeedAsk ID
+Comes from: Top right avatar icon on S01, S03, S04, S07, S09, S10, S11; or Bottom Nav "Profile ID" tab.
+Goes to:
+Tap "Share My Finder QR" / Master Pass ➔ S34 (dialog / full screen modal)
+Tap "Digital Receipts & Warranty Vault" ➔ S33 (bottom sheet)
+Tap "Notification & Price Drop Alerts" ➔ S18 (bottom sheet)
+Tap Bottom Nav: "Discovery" ➔ S09, "Radar Map" ➔ S10, "Lists" ➔ S01 (full screen)
+Carries data: User account ID (NEEDASK-DH-8921), tier level (Tier 4), Master Pass token.
+S13: Add to List — Quick Select Modal
+Comes from: S09 (Tap trending item), S11 (Tap + Add on store inventory).
+Goes to:
+Tap list radio option ("Weekly Grocery Bazar") ➔ Stays on same screen (selects radio)
+Tap "Create New Custom List" ➔ S03 (full screen)
+Tap "Add to 'Weekly Grocery Bazar' (৳480)" ➔ Closes modal to caller screen (S09 or S11)
+Carries data: Appends selected product_id and unit price to chosen list_id.
+S14: Item Customization & Special Note Modal
+Comes from: S03 (Tap item card or edit directive).
+Goes to:
+Tap close X / "Cancel & Discard Directives" ➔ Closes modal to S03
+Tap "Update Item in List" ➔ Closes modal and updates target item card in S03
+Carries data: Selected grain quality matrix, packaging standard (Cloth Sack/No Plastic), custom Bangla note string.
+S15: Smart Voice & Quick-Add Modal
+Comes from: S03 (Tap search field voice/barcode icon), S09 (Tap "Voice" search button).
+Goes to:
+Tap close X ➔ Closes modal
+Tap "Tap to Pause / Resume" mic ➔ Stays on same screen (toggles recording)
+Tap "Add 2 Items to List" ➔ Closes modal and injects parsed entity stream into S03
+Carries data: Extracted SKU strings (Miniket chal 5 kg, Teer tel 2 litre), estimated BDT total.
+S16: Mega List Template Customizer Modal
+Comes from: S01 (Tap "Use Template"), S02 (Tap "Use Template").
+Goes to:
+Tap close X ➔ Closes modal
+Toggle item checkboxes ➔ Stays on same screen (recalculates curated count & budget)
+Select Destination List ("Monthly Family Bazar - Nov" vs "Weekly Grocery Bazar") ➔ Stays on same screen
+Tap "Import 16 Selected Items" ➔ S03 (full screen) populated with imported items
+Carries data: Pre-curated template item objects, quantities, estimated budget total (৳3,450).
+S17: List Share & Export Sheet
+Comes from: S01 (Tap list card share/export), S11 (Tap share store).
+Goes to:
+Tap close X / "Done" ➔ Closes bottom sheet
+Tap "Scan to Clone Live List" ➔ Opens camera scanner / closes sheet
+Tap "Share via WhatsApp" ➔ Triggers device WhatsApp intent
+Tap "Copy Live Share Link" ➔ Closes sheet with toast notification
+Carries data: List token (TOKEN: #BZR-77), parsed checklist text.
+S18: List Reminder & Geofence Alarm Modal
+Comes from: S01 (Tap reminder icon), S12 (Tap notification preferences).
+Goes to:
+Tap close X / "Turn Off Alert" ➔ Closes modal
+Switch tabs ("1. Time & Schedule" vs "2. Proximity Geofence") ➔ Stays on same screen
+Tap "Save Smart Reminder" ➔ Closes modal to S01 with reminder state active
+Carries data: Target day (Friday Bazar), alert time (08:30 AM), geofence boundary coordinates.
+S19: List Duplicate, Reset & Archive Modal
+Comes from: S01 (Tap list management / overflow on card).
+Goes to:
+Tap "Cancel" ➔ Closes modal
+Select action ("Duplicate & Re-order", "Merge", "Clear Completed", "Archive") ➔ Stays on same screen
+Tap "Execute: Duplicate & Re-order" ➔ Opens freshly duplicated list in S03
+Carries data: Action directive type (duplicate, archive, reset), target list_id.
+S20: Store Filter & Sort Sheet
+Comes from: S04 (Tap filter button).
+Goes to:
+Tap close X / "Reset" ➔ Stays on same screen
+Toggle operational status / sort criteria ➔ Stays on same screen
+Tap "Apply Filters (14 Stores Found)" ➔ Closes sheet to S04 with filtered results
+Carries data: Sort priority (Stock Match %), radius threshold (1.5 km), open-now boolean.
+S21: Store Inventory & Price Breakdown Modal
+Comes from: S04 (Tap store card or "Inspect Availability").
+Goes to:
+Tap close X ➔ Closes modal
+Tap "Call Store Clerk" ➔ Triggers phone call intent
+Tap "Select This Store & Route" ➔ S06 (full screen navigation for this single store)
+Carries data: Target store_id (Shwapno Express), aisle positions (Aisle 3, Aisle 5), final payable (৳1,095).
+S22: Store Quick-Preview & Inventory Peek Modal
+Comes from: S10 (Tap store map pin).
+Goes to:
+Tap close X ➔ Closes modal
+Tap "Get Walking Directions" ➔ S06 (full screen)
+Tap "Reserve & Pre-Order for Pickup" ➔ S27 (bottom sheet)
+Carries data: Target store pin coordinates, match percentage (100%), verified inventory SKUs.
+S23: Search Radius & Location Selector Modal
+Comes from: S09 (Tap "Active Search Radius"), S10 (Tap radius control).
+Goes to:
+Tap close X ➔ Closes modal
+Select saved preset hub (Home, Work, Shimanto Square) ➔ Stays on same screen
+Adjust discovery radius slider (0.5k to 5.0k) ➔ Stays on same screen
+Tap backdrop / auto-saves ➔ Closes to caller screen (S09 or S10)
+Carries data: Selected GPS anchor point, active search radius in kilometers.
+S24: Transit Mode & Rickshaw Fare Modal
+Comes from: S05 (Tap walking/rickshaw advisory).
+Goes to:
+Tap close X / "Keep Default Walking" ➔ Closes modal
+Select transit strategy card (Walking Only vs Rickshaw Assisted vs Shared Bike) ➔ Stays on same screen
+Tap "Confirm Transit Plan & Start Navigation" ➔ S06 (full screen with chosen transit mode)
+Carries data: Transit type (Rickshaw Assisted), fare estimate (৳30), estimated travel time (7 mins).
+S25: Route Reorder & Optimization Modal
+Comes from: S05 (Tap optimization strategy selector).
+Goes to:
+Tap close X / "Cancel" ➔ Closes modal
+Select strategy (Least Walking, Single Store, Lowest Total Price) ➔ Stays on same screen
+Tap "Update Route Plan" ➔ Closes modal and updates itinerary order on S05
+Carries data: Optimization algorithm mode, sequenced array of store stop IDs.
+S26: Navigation Reroute & Incident Report Modal
+Comes from: S06 (Tap "Report Store Issue" or obstruction alert).
+Goes to:
+Tap "Cancel / Keep Active Path" ➔ Closes modal
+Select detour (Alleyway 9/A Bypass vs Continue Current Path) ➔ Stays on same screen
+Tap "Apply Reroute & Update Navigation" ➔ Closes modal to S06 with updated navigation path
+Carries data: Detour waypoint coordinates, time variance delta (-4 min).
+S27: Store Arrival & Pickup Code Modal
+Comes from: S06 (Proximity geofence trigger <20m), S11 (Tap "Pre-Order Pickup").
+Goes to:
+Tap close X ➔ Closes modal to S06 or S07
+Tap pickup token container ("#ND-782") ➔ Stays on same screen (enlarges barcode for POS scanning)
+Verify manifest checklist checkboxes ➔ Stays on same screen
+Carries data: Pickup verification PIN (#ND-782), optical barcode, manifest item list.
+S28: In-Store Barcode & Price Scanner Modal
+Comes from: S07 (Tap "Scan Shelf Barcode"), S09 (Tap "Barcode" search mode).
+Goes to:
+Tap close X ➔ Closes modal
+Point camera at shelf tag ➔ Stays on same screen (verifies price match ৳370)
+Tap "Mark as Collected in Checklist" ➔ Closes modal and checks off item on S07
+Carries data: Scanned UPC code, confirmed shelf unit price, item collected boolean.
+S29: In-Store Shelf Substitution Modal
+Comes from: S07 (Tap "Need Alternate?" or "Apply Aarong 12 pcs").
+Goes to:
+Tap close X ➔ Closes modal
+Select substitute radio (Aarong Brown Eggs vs Kazi Farms vs Postpone) ➔ Stays on same screen
+Tap "Mark Item as Skipped" ➔ Closes modal and marks item skipped on S07
+Tap "Confirm Swap in Checklist (+৳5)" ➔ Closes modal and replaces item on S07
+Carries data: Replaced product_id, substitution brand name, price difference delta (+৳5).
+S30: Emergency Alternative and Stock Swap Modal
+Comes from: S03 or S04 (When an essential medicine like Ace Plus is flagged out-of-stock).
+Goes to:
+Tap close X / back arrow ➔ Closes modal
+Select bio-equivalent radio (Napa Extra 100% Match vs Fast Plus vs Napa 500mg) ➔ Stays on same screen
+Tap "Keep Missing" ➔ Closes modal
+Tap "Confirm & Swap ⇄" ➔ Closes modal and updates list on S03 / S04
+Carries data: Generic equivalent SKU (Napa Extra), verified DGDA compliance token, price difference.
+S31: In-Store Spontaneous Item Quick-Add Modal
+Comes from: S07 (Tap impulse quick-add row).
+Goes to:
+Tap close X / "Cancel & Return to Checklist" ➔ Closes modal
+Tap "Instant Barcode Scan" ➔ Opens camera viewfinder
+Tap quick-pick chips (Aarong Cow Milk, Pran Toast) ➔ Stays on same screen
+Tap quantity steppers (-, +) ➔ Stays on same screen
+Tap "Add to Stop 1 Checklist • ৳870" ➔ Closes modal and appends item to S07
+Carries data: Newly added impulse item SKU, quantity, updated Stop 1 subtotal.
+S32: Store Rating & Review Modal
+Comes from: S08 (Tap store feedback rating stars).
+Goes to:
+Tap close X ➔ Closes modal
+Tap emoji sentiments (Poor, Fair, Okay, Good, Stellar) ➔ Stays on same screen
+Toggle feature tags ("Fast Pre-pack", "Accurate Prices", "Polite Shopkeeper") ➔ Stays on same screen
+Tap "+ Photo" ➔ Uploads camera photo receipt
+Tap submit (auto on rating tap or close) ➔ Closes modal to S08 (+30 XP)
+Carries data: Rating score (1 to 5), sentiment tag array, uploaded photo proofs.
+S33: Receipt Audit & Split-Bill Modal
+Comes from: S08 (Tap "Download Digital Receipt PDF" or "Share Split Request"), S12 (Tap "Digital Receipts Vault").
+Goes to:
+Tap close X / "Done" ➔ Closes modal
+Select split mode (2 People, 3 People, Custom Count) ➔ Stays on same screen (calculates ৳365.00/person)
+Tap "Share Split Request via WhatsApp" ➔ Triggers WhatsApp intent with formatted text
+Tap "Download Official Tax PDF" ➔ Triggers document PDF export
+Carries data: Receipt ledger ID (#NA-8842-DHN), roommate split amount (৳365.00), bKash payment phone number.
+S34: Master QR Pass & Loyalty Modal
+Comes from: S12 (Tap "Share My Finder QR" or tap Master Pass card).
+Goes to:
+Tap close X ➔ Closes modal to S12
+Tap "Copy" manual token ➔ Copies NEEDASK-DH-8921-X9 to clipboard
+QR auto-refreshes every 5:00 minutes (timer on screen)
+Carries data: Encrypted Finder ID, AES-256 session token, active loyalty tier permissions.
+3. Flows & Modules
+Flow 1: List Creation & Curation (Module: Lists) S02 > S16 > S01 > S03 > S14 > S15 > S18 > S19 > S17 User enters empty state or main hub, picks or customizes a template, creates or refines items in the editor with voice or detailed custom notes, sets reminders, and exports/duplicates.
+
+Flow 2: Local Search & Discovery (Module: Explore & Map) S09 > S23 > S10 > S22 > S11 > S13 > S03 User searches products by text, voice, or category, configures radius, views local radar map, peeks at store inventory, opens full store profile, and quick-adds in-stock items directly to a list.
+
+Flow 3: Store Availability Matching & Route Planning (Module: Routing) S03 > S30 > S04 > S20 > S21 > S05 > S24 > S25 > S06 User triggers store match from list editor, swaps out-of-stock items, filters nearby stores, inspects store price breakdown, opens multi-store route planner, adjusts transit mode (Rickshaw) and stop sequence, and launches navigation.
+
+Flow 4: In-Store Errands & Active Navigation (Module: Navigation & In-Store) S06 > S26 > S27 > S07 > S28 > S29 > S31 > S08 User follows GPS turn-by-turn route, handles alleyway detours, triggers arrival pickup verification token at counter, works through in-store collection checklist with shelf barcode scanner, substitutes missing shelf items, adds impulse picks, and completes trip.
+
+Flow 5: Post-Trip Audit, Bill Split & Identity (Module: Receipt & Profile) S08 > S32 > S33 > S12 > S34 User reviews immutable trip receipt, rates shopkeeper with emoji feedback, calculates and shares roommate bill split via WhatsApp, visits user profile, and opens fullscreen Master QR pass for in-store loyalty.
+
+4. Shared Components
+Global 4-Tab Bottom Navigation Bar:
+Tabs: Discovery (Explore), Radar Map, Lists, Profile ID.
+Used in: S01, S02, S09, S10, S12.
+Top Navigation App Bar (Back Arrow < + Screen Title + Profile Avatar Button):
+Used in: S01, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12.
+Modal / Bottom Sheet Drag Handle & Close X Bar:
+Used in: S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25, S26, S27, S28, S29, S30, S31, S32, S33, S34.
+Primary High-Contrast Neon Yellow Action CTA Button:
+Full-width pill button (bg-[#FFF700] / text-black with rounded corners).
+Used in: S01, S02, S03, S04, S05, S06, S07, S08, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S24, S25, S26, S28, S29, S30, S31, S33, S34.
+Interactive Radius / Progress Slider Bar:
+Used in: S06, S07, S10, S14, S20, S23.
+Quantity Increment / Decrement Stepper (-, Count, +):
+Used in: S03, S14, S18, S31, S33.
+QR Code Optical Container with Corner Reticles:
+Used in: S12, S17, S27, S33, S34.
+Product & Store Metadata Micro-Chips (e.g., Aisle 3, 100% In Stock, Open Now):
+Used in: S03, S04, S05, S06, S07, S09, S10, S11, S21, S22, S24, S29, S30, S31.
+5. Identified Structural & UX Issues
+Header Label Mismatch on Modals (Critical Copy Drift):
+Screens S15, S27, S29, S31, S32 display the literal title header "Emergency Load Shed Modal" in their top bar, despite their content actually being Voice Quick-Add, Store Arrival Token, Shelf Substitution, Spontaneous Quick-Add, and Store Review.
+Screens S20, S22, S23 display the top title header "Threshold Configuration Sheet", despite being Store Filter, Store Peek, and Search Radius Selector.
+Screens S14, S19, S21, S24, S26, S33 display the top title header "Telemetry Diagnostics Modal", despite being Item Customization, List Duplicate, Store Inventory Breakdown, Rickshaw Transit, Navigation Reroute, and Receipt Split-Bill. (Note for recreation: rename each modal's visible header to match its actual purpose).
+Duplicate Concept Screens:
+S01 vs S02: S01 is the populated lists screen; S02 is the empty state. They share the same route (/lists).
+S30 vs S29: S30 is pre-trip generic substitution for medicine; S29 is in-store shelf-level food substitution. They are functionally distinct but share similar card structures.
+Dead-End Screens:
+S32 (Store Rating & Review Modal): Has input elements and visual proof uploaders, but lacks an explicit "Submit Rating" button at the bottom (user relies on tapping sentiment or close X).
+S27 (Store Arrival Modal): Has a token display, but no direct "Dismiss & Enter Store" primary CTA; it relies on the header X or tapping checklist.
+Missing Screens in the Complete App Flow:
+No Checkout / Online Payment Method Screen (bKash/Nagad Gateway PIN entry): S08 shows "Paid via bKash / Counter Cash", but the intermediate payment pin sheet is not present.
+No Individual Product Full Details Page (PDP): Tapping a product card in S09 opens S13 (Quick Add to List) rather than a full specification/nutrition sheet.
+6. Visual Asset Requirements
+ID	Screen Name	Real Photo	Map Graphic	Chart / Waveform	None
+S01	NeedAsk — My Lists	No	No	No	Yes
+S02	NeedAsk — My Lists (Empty State)	No	No	No	Yes (Vector Icon)
+S03	NeedAsk — New List Editor	No	No	No	Yes
+S04	Nearby Stores Matching	Yes (Store hero)	Yes (Mini radar)	No	No
+S05	Multi Store Route Planner	Yes (Store thumbnails)	Yes (Route preview)	No	No
+S06	Turn By Turn Store Navigation	No	Yes (Dark vector map)	No	No
+S07	In Store Collection Checklist	No	No	No	Yes
+S08	Shopping Trip Completed & Receipt	No	No	No	Yes (QR vector)
+S09	Search and Discovery Hub	No	No	No	Yes
+S10	Interactive Local Map	No	Yes (Interactive vector map)	No	No
+S11	Shop and Listing Details Page	Yes (Store facade)	Yes (Mini branch map)	No	No
+S12	User Profile and Finders NeedAsk ID	Yes (User headshot)	No	No	No
+S13	Add to List — Quick Select Modal	No	No	No	Yes
+S14	Item Customization & Special Note Modal	Yes (Raw grain sample)	No	No	No
+S15	Smart Voice & Quick-Add Modal	No	No	Yes (Audio waveform)	No
+S16	Mega List Template Customizer Modal	No	No	No	Yes
+S17	List Share & Export Sheet	No	No	No	Yes (QR vector)
+S18	List Reminder & Geofence Alarm Modal	No	No	No	Yes
+S19	List Duplicate, Reset & Archive Modal	No	No	No	Yes
+S20	Store Filter & Sort Sheet	No	No	No	Yes
+S21	Store Inventory & Price Breakdown Modal	No	No	No	Yes
+S22	Store Quick-Preview & Inventory Peek Modal	No	No	No	Yes
+S23	Search Radius & Location Selector Modal	No	No	No	Yes
+S24	Transit Mode & Rickshaw Fare Modal	No	No	No	Yes
+S25	Route Reorder & Optimization Modal	No	Yes (Waypoint mini map)	No	No
+S26	Navigation Reroute & Incident Report Modal	No	No	No	Yes
+S27	Store Arrival & Pickup Code Modal	No	No	No	Yes (Barcode/Token)
+S28	In-Store Barcode & Price Scanner Modal	Yes (Camera shelf backdrop)	No	No	No
+S29	In-Store Shelf Substitution Modal	No	No	No	Yes
+S30	Emergency Alternative and Stock Swap Modal	No	No	No	Yes
+S31	In-Store Spontaneous Item Quick-Add Modal	Yes (Product thumbnail)	No	No	No
+S32	Store Rating & Review Modal	Yes (Receipt/Store uploads)	No	No	No
+S33	Receipt Audit & Split-Bill Modal	No	No	No	Yes
+S34	Master QR Pass & Loyalty Modal	No	No	No	Yes (Master QR)
+7. Recreation Batches (Ordered by Dependencies)
+Batch 1: List Foundation & Curation Core (5 Screens)
+
+S02 (My Lists Empty State)
+S01 (My Lists Landing Screen)
+S16 (Mega List Template Customizer Modal)
+S03 (New List Editor)
+S14 (Item Customization & Special Note Modal) (Rationale: Sets up data creation, empty state, template import, and item curation).
+Batch 2: Search, Discovery & Quick Ingestion (5 Screens)
+
+S09 (Search and Discovery Hub)
+S15 (Smart Voice & Quick-Add Modal)
+S23 (Search Radius & Location Selector Modal)
+S13 (Add to List — Quick Select Modal)
+S18 (List Reminder & Geofence Alarm Modal) (Rationale: Connects multi-modal search, voice parsing, geofencing, and adding items to lists).
+Batch 3: Map Exploration & Store Profiles (5 Screens)
+
+S10 (Interactive Local Map)
+S22 (Store Quick-Preview & Inventory Peek Modal)
+S11 (Shop and Listing Details Page)
+S17 (List Share & Export Sheet)
+S19 (List Duplicate, Reset & Archive Modal) (Rationale: Establishes the physical local radar, shop profiles, and list export/archive actions).
+Batch 4: Store Matching & Multi-Stop Route Optimization (5 Screens)
+
+S04 (Nearby Stores Matching)
+S20 (Store Filter & Sort Sheet)
+S21 (Store Inventory & Price Breakdown Modal)
+S30 (Emergency Alternative and Stock Swap Modal)
+S05 (Multi Store Route Planner) (Rationale: Connects inventory stock matching, out-of-stock medicine swaps, store filtering, and the multi-stop planner).
+Batch 5: Transit & Turn-by-Turn Navigation (4 Screens)
+
+S24 (Transit Mode & Rickshaw Fare Modal)
+S25 (Route Reorder & Optimization Modal)
+S06 (Turn By Turn Store Navigation)
+S26 (Navigation Reroute & Incident Report Modal) (Rationale: Connects transportation calculation, route sequence reordering, live turn-by-turn navigation, and detour bypasses).
+Batch 6: In-Store Collection & Shelf Interactions (5 Screens)
+
+S27 (Store Arrival & Pickup Code Modal)
+S07 (In Store Collection Checklist)
+S28 (In-Store Barcode & Price Scanner Modal)
+S29 (In-Store Shelf Substitution Modal)
+S31 (In-Store Spontaneous Item Quick-Add Modal) (Rationale: The entire in-store physical experience: counter verification, checklist progress, barcode scanning, substitutions, and impulse adds).
+Batch 7: Receipts, Billing & Identity Pass (5 Screens)
+
+S08 (Shopping Trip Completed & Receipt)
+S32 (Store Rating & Review Modal)
+S33 (Receipt Audit & Split-Bill Modal)
+S12 (User Profile and Finders NeedAsk ID)
+S34 (Master QR Pass & Loyalty Modal) (Rationale: Completes the loop with blockchain receipts, feedback, roommate bill splitting, user profiles, and the Master Pass QR).
+# CONNECTION MAP
+
+## A. Screen Connections Compact
+S01 | Comes from: S03, S08, S09, S10, S12 | Goes to: S03 (full screen), S16 (bottom sheet), S17 (bottom sheet), S19 (bottom sheet), S09 (full screen), S10 (full screen), S12 (full screen) | Data: list_id, list_meta
+S02 | Comes from: Launch (0 lists), S19 | Goes to: S03 (full screen), S16 (bottom sheet), S09 (full screen), S10 (full screen), S12 (full screen) | Data: empty_state_flag, template_id
+S03 | Comes from: S01, S02, S16 | Goes to: S01 (full screen), S15 (bottom sheet), S14 (bottom sheet), S04 (full screen), same screen (qty/delete) | Data: items_array, quantities, notes
+S04 | Comes from: S03 | Goes to: S03 (full screen), S20 (bottom sheet), S21 (bottom sheet), S11 (full screen), S05 (full screen), S06 (full screen) | Data: store_id, route_plan_id, stock_match_%
+S05 | Comes from: S04 | Goes to: S04 (full screen), S24 (bottom sheet), S25 (bottom sheet), S06 (full screen) | Data: route_itinerary, stop_order, transit_mode
+S06 | Comes from: S04, S05 | Goes to: S05 (full screen), S26 (bottom sheet), S27 (bottom sheet), S07 (full screen), same screen (GPS guidance) | Data: active_stop_id, stop_items
+S07 | Comes from: S06 | Goes to: S06 (full screen), S29 (bottom sheet), S28 (bottom sheet), S31 (bottom sheet), S08 (full screen), same screen (checks) | Data: checked_skus, basket_total
+S08 | Comes from: S07 | Goes to: S07 (full screen), S33 (bottom sheet), S32 (bottom sheet), S01 (full screen) | Data: receipt_no, total_spent, savings, xp_earned
+S09 | Comes from: S01, S02, S10, S12 | Goes to: S23 (bottom sheet), S15 (dialog), S28 (dialog), S10 (full screen), S11 (full screen), S13 (bottom sheet), S01 (full screen), S12 (full screen) | Data: query, category_id, radius
+S10 | Comes from: S09, S01, S02, S12 | Goes to: S23 (bottom sheet), S22 (bottom sheet), S11 (full screen), S06 (full screen), S09 (full screen), S01 (full screen), S12 (full screen) | Data: store_id, coordinates, radius
+S11 | Comes from: S04, S10, S09 | Goes to: S10/S04 (full screen), S17 (bottom sheet), S13 (bottom sheet), S27 (bottom sheet), same screen (call) | Data: store_id, inventory_skus
+S12 | Comes from: Top Bar Avatar (All), S01, S02, S09, S10 | Goes to: S34 (dialog), S33 (bottom sheet), S18 (bottom sheet), S09 (full screen), S10 (full screen), S01 (full screen) | Data: finder_id, tier, token
+S13 | Comes from: S09, S11 | Goes to: S03 (full screen), S09/S11 (closes) | Data: product_id, price, target_list_id
+S14 | Comes from: S03 | Goes to: S03 (closes) | Data: quality_specs, packaging, bangla_note
+S15 | Comes from: S03, S09 | Goes to: S03 (closes), same screen (mic toggle) | Data: parsed_skus, batch_total
+S16 | Comes from: S01, S02 | Goes to: S03 (full screen), same screen (toggles) | Data: template_skus, est_budget
+S17 | Comes from: S01, S11 | Goes to: S01/S11 (closes), external (whatsapp) | Data: list_token, share_url
+S18 | Comes from: S01, S12 | Goes to: S01/S12 (closes), same screen (tabs) | Data: target_day, alarm_time, geofence
+S19 | Comes from: S01 | Goes to: S03 (full screen), S01 (closes), S02 (closes) | Data: action_mode (duplicate/archive/reset)
+S20 | Comes from: S04 | Goes to: S04 (closes), same screen (filters) | Data: filter_criteria, radius, sort_priority
+S21 | Comes from: S04 | Goes to: S04 (closes), S06 (full screen), same screen (call) | Data: store_id, aisle_locations, final_payable
+S22 | Comes from: S10 | Goes to: S10 (closes), S06 (full screen), S27 (bottom sheet) | Data: store_id, pin_coords, stock_count
+S23 | Comes from: S09, S10 | Goes to: S09/S10 (closes), same screen (presets) | Data: gps_anchor, radius_km
+S24 | Comes from: S05 | Goes to: S05 (closes), S06 (full screen) | Data: transit_type, rickshaw_fare, est_time
+S25 | Comes from: S05 | Goes to: S05 (closes), same screen (reorder) | Data: optimization_strategy, stop_sequence
+S26 | Comes from: S06 | Goes to: S06 (closes), same screen (detours) | Data: detour_route, time_delta
+S27 | Comes from: S06, S11 | Goes to: S06/S07 (closes), same screen (enlarge) | Data: pickup_token, barcode, manifest
+S28 | Comes from: S07, S09 | Goes to: S07/S09 (closes) | Data: scanned_upc, verified_price, match_flag
+S29 | Comes from: S07 | Goes to: S07 (closes) | Data: substitute_sku, price_delta (+৳5)
+S30 | Comes from: S03, S04 | Goes to: S03/S04 (closes) | Data: bioequivalent_sku, price_delta
+S31 | Comes from: S07 | Goes to: S07 (closes), same screen (steppers) | Data: impulse_sku, qty, stop_total
+S32 | Comes from: S08 | Goes to: S08 (closes) | Data: star_rating, tag_pills, photo_proof
+S33 | Comes from: S08, S12 | Goes to: S08/S12 (closes), external (whatsapp) | Data: receipt_hash, split_amount, payment_info
+S34 | Comes from: S12 | Goes to: S12 (closes), same screen (copy) | Data: master_qr, auth_token, permissions
+
+## B. Flows Chains
+1. List Curation: S02 > S16 > S01 > S03 > S14 > S15 > S18 > S19 > S17
+2. Search & Discovery: S09 > S23 > S10 > S22 > S11 > S13 > S03
+3. Store Matching & Routing: S03 > S30 > S04 > S20 > S21 > S05 > S24 > S25 > S06
+4. Navigation & In-Store: S06 > S26 > S27 > S07 > S28 > S29 > S31 > S08
+5. Receipt, Split & Profile: S08 > S32 > S33 > S12 > S34
+
+## C. Recreation Batches
+- Batch 1: S02, S01, S16, S03, S14 (List creation core)
+- Batch 2: S09, S15, S23, S13, S18 (Search, voice & discovery ingestion)
+- Batch 3: S10, S22, S11, S17, S19 (Local map, store profiles & list management)
+- Batch 4: S04, S20, S21, S30, S05 (Store matching, generic swaps & routing)
+- Batch 5: S24, S25, S06, S26 (Transit calculation & navigation guidance)
+- Batch 6: S27, S07, S28, S29, S31 (In-store arrival, checklist, scanner & substitutions)
+- Batch 7: S08, S32, S33, S12, S34 (Receipt audit, bill split, profile & master pass)
